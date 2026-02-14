@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  transition: background 0.5s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth gradient background transition */
+html.light,
+html:not(.dark) {
+  @apply bg-gradient-to-br from-slate-50 via-cyan-50/30 to-purple-50/40;
+}
+
+html.dark {
+  @apply bg-gradient-to-br from-slate-950 via-slate-900 to-purple-950/30;
+}
